@@ -7,15 +7,15 @@
     "logo": "krokoslogo.png",
     "links": [
       {
-        "href": "/KROKOS/GENERALE/SISTEMA",
+        "href": "/GENERALE/SISTEMA",
         "name": "Sistema"
       },
       {
-        "href": "/KROKOS/LUOGHI/Iona/Iona",
+        "href": "/LUOGHI/Iona/Iona",
         "name": "Il Mondo di Iona"
       },
       {
-        "href": "/KROKOS/PERSONAGGI/PLAYER/Alessandro",
+        "href": "/PERSONAGGI/PLAYER/Alessandro",
         "name": "Personaggi"
       }
     ]
